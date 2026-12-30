@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"aetheur","version":"1.0.0","name":"AETHEUR","environment":"client",
+"entrypoints":{"client":["dev.aetheur.Aetheur"]},"mixins":["aetheur.mixins.json"],
+"depends":{"minecraft":"1.21.1","fabricloader":">=0.16.0","fabric-api":"*","java":">=21"}}
